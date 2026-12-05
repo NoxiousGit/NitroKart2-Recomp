@@ -1,6 +1,6 @@
 # Nitro Kart 2 Recomp
 
-[English](README.md) · [Crédits et licences](CREDITS.md) · [Notes de version](RELEASE-2.0.fr.md)
+[English](README.md) · [Crédits et licences](CREDITS.fr.md) · [Notes de version](RELEASE-2.0.fr.md)
 
 Nitro Kart 2 Recomp 2.0 traduit statiquement le code ARMv6 et Thumb de la version iOS compatible vers l’ARM64 natif pour Android, sans émulation CPU pendant le jeu. Il propose le plein écran élargi, le format 3:2 d’origine, jusqu’à 120 images/s selon l’appareil et le rendu ×3 avec un pack graphique facultatif. Le lanceur Android moderne gère l’archive du jeu, les packs et les réglages d’affichage, avec une traduction française améliorée.
 
