@@ -5,3 +5,7 @@ Le Builder Windows x64 1.1 génère et signe localement un APK Android 2.1 depui
 Sélectionnez l’IPA et le dossier de destination dans le Builder. Conservez la clé locale pour mettre à jour une installation communautaire existante. Sur Android, importez la même IPA et, si vous le souhaitez, le pack HD Standard 2.0 inchangé. Le paquet Android est `org.nitrokart2.recomp`.
 
 [English](README.md) · [Installation](INSTALL.fr.md)
+
+## Soutenir le projet
+
+Les dons sur [Ko-fi](https://ko-fi.com/noxiousdev) soutiennent le développement et la maintenance. Ils sont facultatifs et ne donnent aucun accès exclusif au projet ni à du contenu propriétaire.
