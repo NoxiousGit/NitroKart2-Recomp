@@ -1,0 +1,2 @@
+# Keep fingerprinted Builder inputs byte-identical to the release archive.
+Builder/** -text
