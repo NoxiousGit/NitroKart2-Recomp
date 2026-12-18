@@ -1,0 +1,2 @@
+59aaa0e2fdd3dc84e8d12d5e827b8da8bbc9435506fc1177d7ecefb916b44f2f  NitroKart2-Recomp-Builder-1.2-Sources.zip
+ce1e6db79afc85266328e579b3ec7b72429e62a45a4ba27060c85df4e0232b6e  NitroKart2-Recomp-Builder-1.2-Windows-x64.zip

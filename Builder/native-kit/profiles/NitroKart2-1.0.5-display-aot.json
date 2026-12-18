@@ -1,0 +1,20 @@
+{
+  "image_sha256": "5eac69d05057c199932bfab9080b021a986cdba81f7c0b280548c81f3bb147a4",
+  "target": "aarch64-linux-android26",
+  "ranges": 10,
+  "ipa_sha256": "26ec7c1d8869e64aadbf5899a663c77416164b94515a6ef7014e56a28781e4f2",
+  "macho_member": "Payload/CBNK2.app/CBNK2",
+  "macho_parser_sha256": "70fc9ae3df416ec8be8626315a9f36ca6bce2d257e106ab28df9e91277040c3f",
+  "lowerer_sha256": "742f698fdde2df9629a5827f8e9e6c86ff5b13683848aaf02e1152ac778416cb",
+  "exporter_sha256": "97f403c4b2f5f3621be5da1af148b42df8e8829fe2c77ba556074849f9f9edc0",
+  "ghidra_utility_sha256": "6c1e7dce5067b56b25d11ee8a82ed482cf3bd2b51eafc068157fe124d75b6752",
+  "ndk_clang_sha256": "f2e1b93d9dd27b847773e7de61b00f1b49ae27eb20ba434297cc020f768a1dfb",
+  "ndk_lld_sha256": "1260f9d6e0522bd476d040203998fa03406607971c13a9aa74f3f66f1e6d1c5d",
+  "ranges_profile": "NitroKart2-1.0.5-display-ranges.tsv",
+  "component": "display",
+  "outputs": {
+    "display.ll": "b4d4a5b005b7eeea6676d955ee6a7f35f501e99b6da87d9b2b0b14274d5a804e",
+    "display.o": "52fcf280f898a424f8326bf53be9f74203cca07005d893360c6f9bca629d91eb",
+    "display_imports.inc": "107f9c34be2860e886b983ecae068ca986488ebab886dffbfec21b6b8bc9d4fb"
+  }
+}

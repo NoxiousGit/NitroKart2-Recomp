@@ -1,0 +1,98 @@
+{
+  "AndroidJava.cs": {
+    "source_sha256": "1b9a518210f6fcc81b635ac97eb91d96c32ba0f067f19bf33796c3328f62497c",
+    "staged_sha256": "1b9a518210f6fcc81b635ac97eb91d96c32ba0f067f19bf33796c3328f62497c"
+  },
+  "AndroidPlan.cs": {
+    "source_sha256": "cf0df3e57ba408d0f5e3bb2090f2e9e472b103a8eaf40a07d01af6858ce23667",
+    "staged_sha256": "cf0df3e57ba408d0f5e3bb2090f2e9e472b103a8eaf40a07d01af6858ce23667"
+  },
+  "Apk.cs": {
+    "source_sha256": "be2b37ababf985cbb6f32c178f0c86445ef3639cb106dba735ae27679afdfe00",
+    "staged_sha256": "be2b37ababf985cbb6f32c178f0c86445ef3639cb106dba735ae27679afdfe00"
+  },
+  "BinaryRanges.cs": {
+    "source_sha256": "5c4b8fa7245075358b04e71905825e0339462f403e01fd5258ffb005e3640bf8",
+    "staged_sha256": "5c4b8fa7245075358b04e71905825e0339462f403e01fd5258ffb005e3640bf8"
+  },
+  "Core.cs": {
+    "source_sha256": "5b74169ed1c46040f94246a0013200c5a98642a27297dd5c608c0f7b050513d3",
+    "staged_sha256": "b0abe5dc1e1e598b7193c239f170137545984f56d946f309c84340843e126fd4"
+  },
+  "Game.cs": {
+    "source_sha256": "1f22ab27d0153768b0f6fa03db0c0959948f023cb36fa299504ba011d896afa5",
+    "staged_sha256": "73c30409e476e11e0de51f613470dfb2b04124e220bb36de8d1fd4cdbfafb6bf"
+  },
+  "LauncherLogo.cs": {
+    "source_sha256": "26f4826c243bf334211fb5a47e84ca98b6795401c430839a8464f16d74673b52",
+    "staged_sha256": "c2214722a8f805e99454b7635f893bfb34b044d68d9ffde14bc928be1106be18"
+  },
+  "MainForm.cs": {
+    "source_sha256": "586ddfbd2d7fb011b638ddcbb621ec587fa17053b2d4e35646652af2391f8cbe",
+    "staged_sha256": "b7de5969a005515b792ec9d8e7626ca70e13da2843723f795ed70b1a2631ff03"
+  },
+  "NativeHost.cs": {
+    "source_sha256": "aad9ac9ddf3347271172f5fab8fad9d9ab764ca280318a270392d08ceb5483de",
+    "staged_sha256": "aad9ac9ddf3347271172f5fab8fad9d9ab764ca280318a270392d08ceb5483de"
+  },
+  "PipelineTools.cs": {
+    "source_sha256": "b5fdb79a4d09cf27ed215c01144701d1b3c09ec529a79d46268cd2fd37825c02",
+    "staged_sha256": "b5fdb79a4d09cf27ed215c01144701d1b3c09ec529a79d46268cd2fd37825c02"
+  },
+  "Program.cs": {
+    "source_sha256": "d8519d6f6cd85e6adb4c5d33cfdaffc2a25a5f5fb9b4d134593abaf5776d2b10",
+    "staged_sha256": "65c4c49baeca70b2065e49d22452aab049203513d50f338da9f8d4a039ef754d"
+  },
+  "Standard.cs": {
+    "source_sha256": "8a426c6671dc852774049eac54af8c7ea9e0caa0a2b91880f425ef074ab9ed54",
+    "staged_sha256": "d3e52b92ef99f085b98ea3ac804f8fd8e98f939943459aea71bebf5f2a0fe716"
+  },
+  "ZipDirectory.cs": {
+    "source_sha256": "26134a5b25582425f06878572220085df53fe7a83f4fd2e6fd6ca201237c6100",
+    "staged_sha256": "26134a5b25582425f06878572220085df53fe7a83f4fd2e6fd6ca201237c6100"
+  },
+  "PortablePipelines.cs": {
+    "source_sha256": "36e9f967e244472d3434e6d62145aaecce83c284db73c411443b44087aa8cd09",
+    "staged_sha256": "5caadfb6526f8a6ba9f3e0f389d0259f66a4a247dc6c6e860d39845c8eefd8fa"
+  },
+  "DependencyProfiles.cs": {
+    "source_sha256": "7ad1775d28dc93b76ac0ab96edb5180fac054c2480c00b41ad7be425809477bf",
+    "staged_sha256": "72bcd92957b366ef812920a4f235fff40a9b5bd55b9a68a5a79efd5228065198"
+  },
+  "portable/AndroidBuild.cs": {
+    "source_sha256": "89949e8185a1ebdb93bd672435c388f48ecd8ebfa630343494b4c89dcedf6946",
+    "staged_sha256": "89949e8185a1ebdb93bd672435c388f48ecd8ebfa630343494b4c89dcedf6946"
+  },
+  "portable/ToolCache.cs": {
+    "source_sha256": "a83909a070da0a5cfd69015ce895837a776ce92b3521219c4dc6989a9bb11356",
+    "staged_sha256": "a83909a070da0a5cfd69015ce895837a776ce92b3521219c4dc6989a9bb11356"
+  },
+  "portable/ToolSession.cs": {
+    "source_sha256": "bf359a019a3514ede3968b70662633e07849df314d43491f78b0049ec016230d",
+    "staged_sha256": "bf359a019a3514ede3968b70662633e07849df314d43491f78b0049ec016230d"
+  },
+  "Builder.manifest": {
+    "source_sha256": "d0413eeccc31e421d6a49f6008a4fd15e4fd999d4097e70f0c338a9ff370a511",
+    "staged_sha256": "bf551c9c1d1fc2c9cbaec60781d85a46fd4ddb093b7d78da57aeadcb313615a4"
+  },
+  "LICENSE": {
+    "source_sha256": "7f4161319e2f479a77abd148f1b8fde8a0df8c951e44d9a5056181e50cb94df0",
+    "staged_sha256": "7f4161319e2f479a77abd148f1b8fde8a0df8c951e44d9a5056181e50cb94df0"
+  },
+  "portable/LICENSE": {
+    "source_sha256": "7f4161319e2f479a77abd148f1b8fde8a0df8c951e44d9a5056181e50cb94df0",
+    "staged_sha256": "7f4161319e2f479a77abd148f1b8fde8a0df8c951e44d9a5056181e50cb94df0"
+  },
+  "aot/ExportObjectPcode.java": {
+    "source_sha256": "97f403c4b2f5f3621be5da1af148b42df8e8829fe2c77ba556074849f9f9edc0",
+    "staged_sha256": "97f403c4b2f5f3621be5da1af148b42df8e8829fe2c77ba556074849f9f9edc0"
+  },
+  "native/world_catalog.py": {
+    "source_sha256": "8824867c81e08b0f60ce99d092024d455c743e9d8ded46059b60d63ec116ac51",
+    "staged_sha256": "8824867c81e08b0f60ce99d092024d455c743e9d8ded46059b60d63ec116ac51"
+  },
+  "licenses/static-armv6-recompiler-MIT.txt": {
+    "source_sha256": "e4fa9b20e8641f2e7a32a90f26ffd4bbc04b026216aacc0b1c7e1e7f2410a8de",
+    "staged_sha256": "eedb4ff760c6762277ea28ea1ee84ff58582ec8d384686388654ac7a8131361a"
+  }
+}

@@ -1,7 +1,12 @@
-# Installation
+# Crash Bandicoot Nitro Kart 2 Recomp · 2.1
 
-Extract the Windows x64 Builder ZIP to a writable folder and run `NitroKart2-Recomp-Builder.exe` on Windows 10 or 11 with .NET Framework 4.8. Select the compatible 1.0.5 IPA and an output directory, then build the Android 2.1 APK. Missing dependencies are prepared by the Builder.
+1. Verify the release ZIP against SHA256SUMS.txt and extract the entire archive into a writable folder.
+2. Run `NitroKart2-Recomp-Builder.exe` in English or French. Choose the supported IPA 1.0.5 and a destination. Missing tools may download on first use. Allow several GB for the reusable cache.
+3. Install the locally signed APK on an ARM64 Android device and import the same IPA in the launcher.
+4. Import the optional HD Standard 2.0 pack separately from the project release. The community package does not include a Complete pack.
 
-Preserve the Builder's local signing key when upgrading a 2.0 community installation. Transfer the APK to an ARM64 Android device running Android 8 or later and install it. Import the same IPA in the launcher. To use the optional graphics pack, import `NitroKart2-HD-Standard-2.0.zip` and enable HD.
+## Updating
 
-To rebuild the Builder, extract the Sources ZIP and run `powershell -NoProfile -ExecutionPolicy Bypass -File .\Build.ps1` beside the `native-kit` directory.
+Keep a private backup of the entire signing directory and its password. Reuse the existing cache and the same key before building. Android requires the same package, a compatible signing certificate and a compatible version code. If it refuses an update, keep the installed app and its data. Do not uninstall or clear storage. This release keeps the game version, save format and HD recipe. A build signed with a different key cannot update the installed copy.
+
+[Français](README.fr.md) · [Windows x64](https://github.com/NoxiousGit/NitroKart2-Recomp/releases) · [Installation](INSTALL.md) · [Updates](UPDATE.md) · [SHA-256](SHA256SUMS.txt) · [Crédits](CREDITS.md) · [License](LICENSE)

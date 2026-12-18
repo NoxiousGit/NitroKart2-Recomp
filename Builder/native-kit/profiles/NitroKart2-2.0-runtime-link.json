@@ -1,0 +1,404 @@
+{
+  "commands": [
+    [
+      "@ndk/clang++.exe",
+      "--target=aarch64-linux-android26",
+      "-std=c++17",
+      "-O2",
+      "-fPIC",
+      "-fvisibility=hidden",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-c",
+      "@project/android/fuse_pvrtc.cpp",
+      "-o",
+      "@work/fuse_pvrtc.o"
+    ],
+    [
+      "@ndk/clang++.exe",
+      "--target=aarch64-linux-android26",
+      "-std=c++17",
+      "-O2",
+      "-fPIC",
+      "-fvisibility=hidden",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-c",
+      "@project/third_party/powervr/PVRTDecompress.cpp",
+      "-o",
+      "@work/PVRTDecompress.o"
+    ],
+    [
+      "@ndk/clang.exe",
+      "--target=aarch64-linux-android26",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DNK2_GRAPHICS_086",
+      "-DNK2_BRIDGE_088",
+      "-DNK2_HD",
+      "-DNK2_CAROUSEL_OPACITY",
+      "-DNK2_RASTER_HD",
+      "-DNK2_BRIDGE_COVERAGE",
+      "-DNK2_RASTER_3",
+      "-DNK2_HUD_24",
+      "-DNK2_HUD_25",
+      "-DNK2_HUD_RANK_TRIAL",
+      "-DNK2_DEPTH24_DIAGNOSTIC",
+      "-DNK2_RELEASE_STAGING",
+      "-fPIC",
+      "-shared",
+      "-fvisibility=hidden",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-Wl,--gc-sections,-z,defs,-z,max-page-size=16384",
+      "-I",
+      "@project/android",
+      "-isystem",
+      "@work",
+      "-isystem",
+      "@upstream/host/runtime",
+      "-I",
+      "@generated/display/",
+      "-DNK2_COLD_START",
+      "-I",
+      "@generated/cold/",
+      "@project/manager-android/cold_start.c",
+      "@generated/cold/cold-android.o",
+      "@project/manager-android/display_jni.c",
+      "@project/manager-android/gpu_format_probe.c",
+      "@project/manager-android/pvrtc_atc_cache.c",
+      "@project/manager-android/index_buffer_trial.c",
+      "-I",
+      "@generated/core/context/",
+      "-I",
+      "@generated/core/engine/",
+      "@project/manager-android/context_jni.c",
+      "@generated/core/context/context-android.o",
+      "@generated/core/engine/engine-android.o",
+      "-I",
+      "@generated/core/config/",
+      "@generated/core/config/config-android.o",
+      "-I",
+      "@generated/core/frontend/",
+      "@generated/core/frontend/frontend-android.o",
+      "-I",
+      "@generated/core/boot/",
+      "@generated/core/boot/boot-android.o",
+      "@generated/thumb/boot/thumb-android.o",
+      "@generated/core/finish/finish-android.o",
+      "-I",
+      "@generated/frame",
+      "@generated/frame/hd-2.5/hd25-frame-rom4.o",
+      "-DNK2_MENU",
+      "-DNK2_INTERACTIVE",
+      "@generated/thumb/play/thumb-android.o",
+      "-DNK2_PLAY_AUDIO",
+      "-I",
+      "@generated/companions/audio",
+      "@generated/companions/audio/audio-android.o",
+      "-DNK2_CUP_RESULTS",
+      "-I",
+      "@generated/companions/cup-results",
+      "@generated/companions/cup-results/cup_results-android.o",
+      "-DNK2_GRAPHICS_OPTIONS",
+      "-DNK2_TOUCH_WHEEL",
+      "-I",
+      "@generated/companions/touch-wheel",
+      "@generated/companions/wheel-graphics-options-android.o",
+      "-DNK2_TOUCH_RADIO",
+      "-I",
+      "@generated/companions/touch-radio",
+      "@generated/companions/touch-radio/radio-android.o",
+      "-DNK2_PAUSE_MENU",
+      "-I",
+      "@generated/companions/pause-menu",
+      "@generated/companions/pause-menu/pause-android.o",
+      "-DNK2_UNLOCKS_MENU",
+      "-I",
+      "@generated/companions/unlocks",
+      "@generated/companions/unlocks/unlocks-android.o",
+      "-DNK2_MISSION_MENU",
+      "-I",
+      "@generated/companions/mission",
+      "@generated/companions/mission/mission-android.o",
+      "-DNK2_MISSION_SKILL",
+      "-I",
+      "@generated/companions/skill",
+      "@generated/companions/skill/skill-android.o",
+      "-DNK2_MISSION_RESULTS",
+      "-I",
+      "@generated/companions/mission_results",
+      "@generated/companions/mission_results/mission_results-android.o",
+      "-DNK2_TIME_ATTACK",
+      "-I",
+      "@generated/companions/time-attack",
+      "@generated/companions/time-attack/time_attack-android.o",
+      "-DNK2_TIME_HUD",
+      "-I",
+      "@generated/companions/time-hud",
+      "@generated/companions/time-hud/time_hud-android.o",
+      "-DNK2_HELP_MENU",
+      "-I",
+      "@generated/companions/help-menu",
+      "@generated/companions/help-menu/help_menu-android.o",
+      "-DNK2_DEFAULT_RESULTS",
+      "-I",
+      "@generated/companions/default-results",
+      "@generated/companions/default-results/default_results-android.o",
+      "-DNK2_ARCADE_RESULTS",
+      "-I",
+      "@generated/companions/arcade-results",
+      "@generated/companions/arcade-results/arcade_results-android.o",
+      "-DNK2_MENU_REPAIRS",
+      "-I",
+      "@generated/companions/about-menu",
+      "@generated/companions/about-menu/about_menu-android.o",
+      "-I",
+      "@generated/companions/records-menu",
+      "@generated/companions/records-menu/records_menu-android.o",
+      "-I",
+      "@generated/companions/skill-records",
+      "@generated/companions/skill-records/skill_records-android.o",
+      "-DNK2_ACTIVITY_LIFECYCLE",
+      "-I",
+      "@generated/companions/activity",
+      "@generated/companions/activity/activity-android.o",
+      "-DNK2_COMPACT_VERTICES",
+      "@generated/display/display.o",
+      "@project/android/fuse_startup_fbo.c",
+      "@project/android/fuse_compat.c",
+      "@project/android/fuse_phase3.c",
+      "@project/android/fuse_phase3_audio.c",
+      "@project/android/fuse_audio.c",
+      "@project/android/fuse_formats.c",
+      "@project/android/fuse_graphics.c",
+      "@work/fuse_pvrtc.o",
+      "@work/PVRTDecompress.o",
+      "-Wl,--exclude-libs,ALL",
+      "-lc++_static",
+      "-lc++abi",
+      "-lunwind",
+      "-lm",
+      "-laaudio",
+      "-lEGL",
+      "-lGLESv1_CM",
+      "-landroid",
+      "-llog",
+      "-o",
+      "@work/libnk2manager_jni.so"
+    ]
+  ],
+  "import_sources": {
+    "context": "core/context/imports.json",
+    "engine": "core/engine/imports.json",
+    "config": "core/config/imports.json",
+    "frontend": "core/frontend/imports.json",
+    "boot": "core/boot/imports.json",
+    "frame": "frame/imports.json"
+  },
+  "runtime_cells": {
+    "context": [
+      [
+        1863736,
+        927779209
+      ],
+      [
+        1863804,
+        1905664
+      ],
+      [
+        1897724,
+        847648
+      ],
+      [
+        1905564,
+        1173548
+      ],
+      [
+        1905572,
+        1173392
+      ],
+      [
+        1905576,
+        1173320
+      ],
+      [
+        1906640,
+        1236540
+      ],
+      [
+        1906644,
+        1235024
+      ],
+      [
+        1906652,
+        1235516
+      ]
+    ],
+    "engine": [
+      [
+        1863736,
+        927779209
+      ],
+      [
+        1906592,
+        1234972
+      ],
+      [
+        1912468,
+        1685350
+      ]
+    ],
+    "config": [
+      [
+        1863736,
+        927779209
+      ]
+    ],
+    "frontend": [
+      [
+        1863736,
+        927779209
+      ],
+      [
+        1864156,
+        805374704
+      ]
+    ],
+    "boot": [
+      [
+        1863736,
+        927779209
+      ],
+      [
+        1864156,
+        805374704
+      ],
+      [
+        1864892,
+        1382033
+      ]
+    ],
+    "frame": [
+      [
+        1863736,
+        927779209
+      ],
+      [
+        1864156,
+        805374704
+      ],
+      [
+        1864892,
+        1382033
+      ],
+      [
+        1912732,
+        805373568
+      ],
+      [
+        1912736,
+        805373952
+      ],
+      [
+        1912756,
+        805373984
+      ]
+    ],
+    "launch": [
+      [
+        805378372,
+        805378560
+      ],
+      [
+        805378384,
+        286331153
+      ],
+      [
+        805378388,
+        1066471697
+      ],
+      [
+        4294966984,
+        0
+      ],
+      [
+        4294966988,
+        0
+      ],
+      [
+        4294966992,
+        1
+      ],
+      [
+        4294966996,
+        805378176
+      ],
+      [
+        4294967000,
+        4294967036
+      ],
+      [
+        4294967004,
+        4294967024
+      ],
+      [
+        4294967008,
+        805347328
+      ]
+    ]
+  },
+  "header_sha256": {
+    "context_cells.inc": "a7e8b675ff8d07d5098403c6a62e0ddd33dc310ccdc3a6c6adbe64f91962cc8e",
+    "context_imports.inc": "c80d403103e17d805a1234b37eaf3213150ce0976579e04b22d64abd2e004edf",
+    "engine_cells.inc": "2127870e3ab84747221b9ede776f12f42ab8ba0524942312f0923d5b934d9557",
+    "engine_imports.inc": "35d9299043dcff79e88b1f2dae806822ab8c62519eeb57e53348ae1b8afa9f25",
+    "config_cells.inc": "2c1a48d007a0d03427bd53055fc5bbe14d4dea9d76dcb8f517daaed4a10a4a95",
+    "config_imports.inc": "c80d403103e17d805a1234b37eaf3213150ce0976579e04b22d64abd2e004edf",
+    "frontend_cells.inc": "9e06c925724ea72fadce86004070260c543416551f7170e849f6d2515378963a",
+    "frontend_imports.inc": "d8c3591cda7d187cd15a1aa61488410a5e76d3cfcc66b23d755a39a839ee62e9",
+    "boot_cells.inc": "dfc70df13c17292c0033b26c235d7d6fc219fdb4c8c71b1c75f3fc32f6725144",
+    "boot_imports.inc": "7445e36eafd2ee1c1586bb4b14701460b8052671727d17977a92f2cfa23ed9b8",
+    "frame_cells.inc": "233b8a061eaab04a932ef7edbb5579ebadaedd6e3011cf5828a22a4f876c028f",
+    "frame_imports.inc": "7445e36eafd2ee1c1586bb4b14701460b8052671727d17977a92f2cfa23ed9b8",
+    "launch_cells.inc": "5ec4b84fb9216880522ad6c8c4b3012b1ce200b12ca390a273dae7ef42ef560b"
+  },
+  "object_sha256": {
+    "cold/cold-android.o": "c810d124c1bf4a54e74030e9e1dfdbd0b231e21f12e209d045a86eb0d405d339",
+    "core/context/context-android.o": "a63f2b178b93c17965d816f5cbc486172a47b656738a032d9f77015267acfd2f",
+    "core/engine/engine-android.o": "c3316b75666e2e986e0750ae2e64d3d5ff48b275b8e38a27e7ccc17e65502840",
+    "core/config/config-android.o": "dbe724a918a9ab09bcbce20669ddd342b9c4e8bc9b2951e270a7a624adbb12c2",
+    "core/frontend/frontend-android.o": "9292d90360fb22f9cb5caecaa4cc27db3c239eb652897d1832c1d13a0d9decc2",
+    "core/boot/boot-android.o": "6b30efdb1a8ff3521ac184ca5ca9e7447fd177d6947b80bd471a3b25374cc764",
+    "thumb/boot/thumb-android.o": "0712a0a5df4f550cd54b31d5ebac62d9b45e4cc083f0dffcb6335e31f772494f",
+    "core/finish/finish-android.o": "84d2e158172d206fb4ff68d6b3bbc06539a9a5fded56481fd38e3548cfd8c578",
+    "frame/hd-2.5/hd25-frame-rom4.o": "04f3792328cd88099ef04fa5f47e40f2e3f1ecbb874d0900fc209a100ec6aafb",
+    "thumb/play/thumb-android.o": "48c70a022edb89c1d39db1f6d8d8bfe5a9e344a1acd34670e57253d32c396e6c",
+    "companions/audio/audio-android.o": "c054b39951ee8538874e6e3c4125525239c210c15a6eb45e49118733a09a6d24",
+    "companions/cup-results/cup_results-android.o": "7ca9389d508d7ef30611c132065b29a0c9f190634cc421520b26370fa6407753",
+    "companions/wheel-graphics-options-android.o": "bc2f139971cf77058870f536f0f40798207e56b29e2a2f07de7f294fd0f2f414",
+    "companions/touch-radio/radio-android.o": "97efad566d3f85bb4978f3a35c6f301c370ff03260b281a5284b4a87ccb6b66f",
+    "companions/pause-menu/pause-android.o": "2dea90366d95944e6fe27f4e9d4c678e5197563dbec9850be09f17f010351018",
+    "companions/unlocks/unlocks-android.o": "c954c7624e0d2f79c62a22eff0ca6546246e5afecaa724386d297aeaa07eb574",
+    "companions/mission/mission-android.o": "20a55060e59917b7da0e2c9e34ea1b560906778c4a1a453c14880fb4f0b180c4",
+    "companions/skill/skill-android.o": "26becd1bfb52df579aa146199b3dad56a846130344f45e55bfccc8cd6c2addc6",
+    "companions/mission_results/mission_results-android.o": "813870558aa9519c7fc4be5e91203f64719217cf37dda1c44313062a0be80c63",
+    "companions/time-attack/time_attack-android.o": "beaaa654fbe36a5749afcb87d6601dd573378e338900273a6888b9def311efa6",
+    "companions/time-hud/time_hud-android.o": "557fb87f8cf8fef43e066a7266cf6f43c1646a267ad5fdd09d8e689df872faed",
+    "companions/help-menu/help_menu-android.o": "a229219c74bafab17d0f57395b2cf4a484d72b9be9b51c61e65e685a5421788a",
+    "companions/default-results/default_results-android.o": "7968fa2bdd752dcdd172db1acbac78578938764f5ad2a2c099035cffd50a1308",
+    "companions/arcade-results/arcade_results-android.o": "79ed2e646b35632d943e7395308dc680cc99f32c1d7de4b5a1c46b9d5ca130f0",
+    "companions/about-menu/about_menu-android.o": "46fc1fe7f5ce07cec28ff06480e52d564c760c2ee46684de2dbf67212a1c9b8a",
+    "companions/records-menu/records_menu-android.o": "c93aa573ecdee6e0c3095f14bc213c206c256756727151221354879c2f9ad994",
+    "companions/skill-records/skill_records-android.o": "08966006783398f3ae871f58e1db58b47c01fde7b387b0fb6f2010f75021849a",
+    "companions/activity/activity-android.o": "a69c7ff525e952e79bc3dbf22ab011d12b25823a51cbea704c1b6538e289bc90",
+    "display/display.o": "52fcf280f898a424f8326bf53be9f74203cca07005d893360c6f9bca629d91eb"
+  },
+  "image_sha256": "5eac69d05057c199932bfab9080b021a986cdba81f7c0b280548c81f3bb147a4",
+  "parser_sha256": "70fc9ae3df416ec8be8626315a9f36ca6bce2d257e106ab28df9e91277040c3f",
+  "native_library_sha256": "1143c457b197172ab461db7d410af2fe9fe96647fea7d7f069397f0b6e3485a0",
+  "assertion_source_root": "nitrokart2/source--"
+}

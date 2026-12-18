@@ -1,0 +1,51 @@
+{
+  "image_sha256": "5eac69d05057c199932bfab9080b021a986cdba81f7c0b280548c81f3bb147a4",
+  "target": "aarch64-linux-android26",
+  "arm_instructions": 792,
+  "thumb_instructions": 60,
+  "ranges": 55,
+  "rom_ranges": [
+    [
+      8192,
+      20480
+    ],
+    [
+      1171456,
+      1175552
+    ],
+    [
+      1183744,
+      1187840
+    ],
+    [
+      1232896,
+      1236992
+    ],
+    [
+      1241088,
+      1245184
+    ],
+    [
+      1277952,
+      1282048
+    ],
+    [
+      1658880,
+      1662976
+    ]
+  ],
+  "final_pc": "0x44b8",
+  "ir_sha256": "d128d626462cc908ee37f36e69c7f9500b930bbeb923d52f5ed175d80013a529",
+  "object_sha256": "c810d124c1bf4a54e74030e9e1dfdbd0b231e21f12e209d045a86eb0d405d339",
+  "elf_sha256": "a6632b946b9e9ea1b8ddada792572f7dac95897fddc232b0bca5e7dd80c8d7c9",
+  "ipa_sha256": "26ec7c1d8869e64aadbf5899a663c77416164b94515a6ef7014e56a28781e4f2",
+  "macho_member": "Payload/CBNK2.app/CBNK2",
+  "macho_parser_sha256": "70fc9ae3df416ec8be8626315a9f36ca6bce2d257e106ab28df9e91277040c3f",
+  "lowerer_sha256": "742f698fdde2df9629a5827f8e9e6c86ff5b13683848aaf02e1152ac778416cb",
+  "exporter_sha256": "97f403c4b2f5f3621be5da1af148b42df8e8829fe2c77ba556074849f9f9edc0",
+  "bindings_sha256": "d1d2c41538a6a0532dce682f2a60bb67fb3817391aeadc70c353925c1b75554c",
+  "ghidra_utility_sha256": "6c1e7dce5067b56b25d11ee8a82ed482cf3bd2b51eafc068157fe124d75b6752",
+  "ndk_clang_sha256": "f2e1b93d9dd27b847773e7de61b00f1b49ae27eb20ba434297cc020f768a1dfb",
+  "ndk_lld_sha256": "1260f9d6e0522bd476d040203998fa03406607971c13a9aa74f3f66f1e6d1c5d",
+  "ranges_profile": "NitroKart2-1.0.5-cold-ranges.tsv"
+}
